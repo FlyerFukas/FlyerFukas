@@ -34,11 +34,11 @@ Month-end close and internal control engine where the language model never touch
 ### Recently updated
 
 <!-- son-isler basla -->
+- [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · 2026-12-02
 - [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · 2026-11-18
 - [aylik-finans](https://github.com/FlyerFukas/aylik-finans) · 2026-11-18
 - [iliski-haritasi-acik](https://github.com/FlyerFukas/iliski-haritasi-acik) · 2026-11-18
 - [gelir-gider](https://github.com/FlyerFukas/gelir-gider) · 2026-11-18
-- [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · 2026-11-17
 <!-- son-isler bitir -->
 
 ### Statistics
