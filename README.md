@@ -82,8 +82,8 @@ I make agents, automations and data products for work where a wrong number costs
 <summary><b>Recently updated</b></summary>
 
 <!-- son-isler basla -->
-- [istatistik-okul-projeleri](https://github.com/FlyerFukas/istatistik-okul-projeleri) · 2026-12-20
 - [aylik-finans](https://github.com/FlyerFukas/aylik-finans) · 2026-12-20
+- [istatistik-okul-projeleri](https://github.com/FlyerFukas/istatistik-okul-projeleri) · 2026-12-20
 - [gelir-gider](https://github.com/FlyerFukas/gelir-gider) · 2026-12-20
 - [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · 2026-12-20
 - [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · 2026-12-20
