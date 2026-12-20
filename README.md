@@ -1,56 +1,94 @@
-# Furkan Akduman
+<img src="assets/hero.gif" width="100%" alt="Furkan Akduman. I build AI systems that check their own work. Istanbul, AI automation, statistics. A scan line crosses a grid of coloured squares and finds 14 of 14 planted errors.">
 
-Applied AI and automation, Istanbul. I build AI systems that businesses can trust: agents, automations and data products with checks, audit trails and cost control built in. Statistics student at Mimar Sinan Fine Arts University.
+<p align="center">
+  <a href="https://furkanakduman.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2436E8?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/furkanakduman/"><img src="https://img.shields.io/badge/LinkedIn-C2186B?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://aramizdakalsin.app"><img src="https://img.shields.io/badge/Live_app-B3202C?style=for-the-badge" alt="Live app: Aramızda Kalsın"></a>
+  <a href="https://furkanakduman.vercel.app/demo/mizankopru/index.html"><img src="https://img.shields.io/badge/Live_demo-0A6B43?style=for-the-badge" alt="Live demo: MizanKöprü"></a>
+</p>
+
+I make agents, automations and data products for work where a wrong number costs money. The grid above shows a real result: MizanKöprü was given demo accounts with 14 hidden errors and found all of them.
 
 **Looking for:** AI Consultant or AI Automation roles, full time from January 2027. Open to relocation (EU, UAE, Americas) or remote.
 
-[Portfolio](https://furkanakduman.vercel.app) · [LinkedIn](https://www.linkedin.com/in/furkanakduman/)
+## Projects
 
-<table><tr><td valign="top" width="34%">
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/mizankopru"><img src="assets/mizankopru.gif" width="100%" alt="Bridge chart from budget 77.0 to actual 71.0 million euro: price, mix, volume, exchange rate"></a>
+<b><a href="https://github.com/FlyerFukas/mizankopru">MizanKöprü</a></b> closes the month for a group of companies and shows why the budget was missed. The AI never touches a number.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/rafradar-kod"><img src="assets/rafradar.gif" width="100%" alt="Searching solgar returns 72 of its products, searching multivitamin returns none in 36 results"></a>
+<b><a href="https://github.com/FlyerFukas/rafradar-kod">RafRadar</a></b> checks whether shoppers can find a brand online when they do not type its name.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/aramizda-acik"><img src="assets/aramizda.gif" width="100%" alt="An anonymous post about a third failed interview gets four replies: ben de, which means me too"></a>
+<b><a href="https://github.com/FlyerFukas/aramizda-acik">Aramızda Kalsın</a></b> is a live social app for what did not work out. People answer with "me too" instead of likes.
+</td>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/angie-kod"><img src="assets/angie.gif" width="100%" alt="Angie answers a Turkish question about today's calendar in a chat"></a>
+<b><a href="https://github.com/FlyerFukas/angie-kod">Angie</a></b> is a Telegram assistant that speaks Turkish and looks after calendar, mail and tasks. Built on n8n and Claude.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/gozetimli-ogrenme"><img src="assets/gozetimli.gif" width="100%" alt="With random labels a leaky test reports 73 percent, a fair test 53 percent"></a>
+<b><a href="https://github.com/FlyerFukas/gozetimli-ogrenme">gozetimli-ogrenme</a></b> shows how a model can report 73% on random data, and how to test it fairly.
+</td>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/gozetimsiz-ogrenme"><img src="assets/gozetimsiz.gif" width="100%" alt="K-Means cuts two rings in half, DBSCAN finds both rings"></a>
+<b><a href="https://github.com/FlyerFukas/gozetimsiz-ogrenme">gozetimsiz-ogrenme</a></b> tells you whether the customer groups you found are really there.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/yz-iz-denetimi"><img src="assets/yz.gif" width="100%" alt="Three phrases that read like AI writing are highlighted one by one"></a>
+<b><a href="https://github.com/FlyerFukas/yz-iz-denetimi">yz-iz-denetimi</a></b> marks the lines in your text that read like AI, with a reason and a suggestion. Turkish and English.
+</td>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/gelir-gider"><img src="assets/gelirgider.gif" width="100%" alt="A month of sample spending split into fixed costs, instalments and everything else"></a>
+<b><a href="https://github.com/FlyerFukas/gelir-gider">Gelir Gider</a></b> is a budget app that keeps your records on your phone. <a href="https://gelir-gider-iota.vercel.app">Open it</a>.
+</td>
+</tr>
+</table>
 
-### Open code
+## Tests behind the work
 
-- [Angie](https://github.com/FlyerFukas/angie-kod): Telegram assistant in Turkish on n8n and Claude; documents 10 n8n 2.x pitfalls
-- [RafRadar](https://github.com/FlyerFukas/rafradar-kod): how visible a brand is in Trendyol and N11 search
-- [Erişilebilirlik](https://github.com/FlyerFukas/erisilebilirlik): checks whether people can use an interface without a manual
-- [İlişki Haritası](https://github.com/FlyerFukas/iliski-haritasi-acik): contact tracker on Ferrazzi's method
-- [Gelir Gider](https://github.com/FlyerFukas/gelir-gider): offline budget app, [live](https://gelir-gider-iota.vercel.app)
-- [Aylık Finans](https://github.com/FlyerFukas/aylik-finans): reads bank statements, feeds Gelir Gider
-- [VoxCPM2 Turkish voices](https://github.com/FlyerFukas/voxcpm2-turkce-ses-tasarimi): voice design on a 4 GB GPU
-- [Commerce Digital](https://github.com/FlyerFukas/commerce-digital-skills): 6 Claude skills from 5 behavioural-psychology books
+<img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: gozetimli-ogrenme 562, dogrusal-modeller 451, aramizda-acik 403, gozetimsiz-ogrenme 275, erisilebilirlik 146, yz-iz-denetimi 40">
 
-</td><td valign="top" width="33%">
+## More open work
 
-### Live products
+| For | Repositories |
+|---|---|
+| **Claude Code** | [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · [pr-ve-dogal-yazim-skilleri](https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri) · [antigravity-sync](https://github.com/FlyerFukas/antigravity-sync) |
+| **The web** | [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · [gorunurluk-pano-acik](https://github.com/FlyerFukas/gorunurluk-pano-acik) · [iliski-haritasi-acik](https://github.com/FlyerFukas/iliski-haritasi-acik) |
+| **Data and statistics** | [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller) · [goz-hizasi](https://github.com/FlyerFukas/goz-hizasi) · [aylik-finans](https://github.com/FlyerFukas/aylik-finans) · [coursework](https://github.com/FlyerFukas/istatistik-okul-projeleri) |
 
-**[Aramızda Kalsın](https://aramizdakalsin.app)**<br>
-A Turkish social network where people share failures anonymously and answer with "me too" instead of likes: the anti-LinkedIn. Built on Next.js and Postgres with eight cloud services; code is private.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+</p>
 
-**[MizanKöprü](https://furkanakduman.vercel.app/work/mizankopru)**<br>
-Month-end close and internal control engine where the language model never touches a number. Found all 14 errors planted in its synthetic demo set: [try the demo](https://furkanakduman.vercel.app/demo/mizankopru/index.html).
-
-</td><td valign="top" width="33%">
-
-### Recently updated
+<details>
+<summary><b>Recently updated</b></summary>
 
 <!-- son-isler basla -->
-- [antigravity-sync](https://github.com/FlyerFukas/antigravity-sync) · 2026-12-09
-- [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · 2026-12-02
-- [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · 2026-11-18
-- [aylik-finans](https://github.com/FlyerFukas/aylik-finans) · 2026-11-18
-- [iliski-haritasi-acik](https://github.com/FlyerFukas/iliski-haritasi-acik) · 2026-11-18
+- [istatistik-okul-projeleri](https://github.com/FlyerFukas/istatistik-okul-projeleri) · 2026-12-20
+- [aylik-finans](https://github.com/FlyerFukas/aylik-finans) · 2026-12-20
+- [gelir-gider](https://github.com/FlyerFukas/gelir-gider) · 2026-12-20
+- [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · 2026-12-20
+- [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · 2026-12-20
 <!-- son-isler bitir -->
 
-### Statistics
+</details>
 
-[Six coursework projects](https://github.com/FlyerFukas/istatistik-okul-projeleri): portfolio optimisation, game theory as a linear program, regression, R and Excel, each with report and data.
-
-</td></tr></table>
-
-### How I work
-
-- **The engine produces the numbers; AI only interprets them.** Switching the AI layer off leaves every figure unchanged.
-- **Missing data is never skipped silently.** A step that cannot run is reported with its reason.
-- **Every system has an independent check.** Demo data carries an answer key the pipeline never reads.
-
-<sub>Open repositories are free for noncommercial use (PolyForm Noncommercial 1.0.0); commercial use needs a licence. The "Recently updated" list refreshes daily.</sub>
+<sub>Most repositories are free for noncommercial use (PolyForm Noncommercial 1.0.0); commercial use needs a licence. Amounts and messages in the animations are sample data.</sub>

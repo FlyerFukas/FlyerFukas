@@ -8,7 +8,7 @@ istek = urllib.request.Request(
     f"https://api.github.com/users/{KULLANICI}/repos?type=owner&sort=pushed&per_page=30",
     headers={"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {})},
 )
-depolar = [d for d in json.load(urllib.request.urlopen(istek)) if not d["private"] and not d["fork"] and d["name"] != KULLANICI]
+depolar = [d for d in json.load(urllib.request.urlopen(istek)) if not d["private"] and not d["fork"] and d["name"] not in (KULLANICI, "angie", "rafradar")]
 satirlar = [
     f"- [{d['name']}]({d['html_url']}) · {d['pushed_at'][:10]}"
     for d in depolar[:5]
