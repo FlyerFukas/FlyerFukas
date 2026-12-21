@@ -56,9 +56,40 @@ I make agents, automations and data products for work where a wrong number costs
 </tr>
 </table>
 
+## Statistics that earns its keep
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/zaman-serileri"><img src="assets/zaman.gif" width="100%" alt="Eleven years of airline passengers, then a forecast for the twelfth: 6.7 percent average miss, 11 of 12 months inside the band"></a>
+<b><a href="https://github.com/FlyerFukas/zaman-serileri">zaman-serileri</a></b> forecasts next year from monthly numbers and tells you when the model is not good enough yet.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/regresyon-analizi"><img src="assets/regresyon.gif" width="100%" alt="One of 11 points is flagged; refitting without it moves the slope from 0.50 to 0.35"></a>
+<b><a href="https://github.com/FlyerFukas/regresyon-analizi">regresyon-analizi</a></b> finds the data point that is bending your regression before it bends your decision.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/dogrusal-programlama"><img src="assets/dogrusal.gif" width="100%" alt="The profit line stops at 80 tables and 30 chairs, profit 4,100"></a>
+<b><a href="https://github.com/FlyerFukas/dogrusal-programlama">dogrusal-programlama</a></b> turns limited hours, budget or stock into the plan that earns the most.
+</td>
+<td valign="top">
+
+**Also in data**
+
+- [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller): compare models with one F test, in R
+- [goz-hizasi](https://github.com/FlyerFukas/goz-hizasi): who owns the first page of an online search
+- [aylik-finans](https://github.com/FlyerFukas/aylik-finans): bank statements to a monthly budget, offline
+- [coursework](https://github.com/FlyerFukas/istatistik-okul-projeleri): portfolio optimisation, game theory, R and Excel
+
+</td>
+</tr>
+</table>
+
 ## Tests behind the work
 
-<img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: gozetimli-ogrenme 562, dogrusal-modeller 451, aramizda-acik 403, gozetimsiz-ogrenme 275, erisilebilirlik 146, yz-iz-denetimi 40">
+<img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: gozetimli-ogrenme 562, dogrusal-modeller 451, aramizda-acik 403, regresyon-analizi 363, zaman-serileri 295, gozetimsiz-ogrenme 275, dogrusal-programlama 207, erisilebilirlik 146, yz-iz-denetimi 40">
 
 ## More open work
 
@@ -66,7 +97,6 @@ I make agents, automations and data products for work where a wrong number costs
 |---|---|
 | **Claude Code** | [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · [pr-ve-dogal-yazim-skilleri](https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri) · [antigravity-sync](https://github.com/FlyerFukas/antigravity-sync) |
 | **The web** | [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · [gorunurluk-pano-acik](https://github.com/FlyerFukas/gorunurluk-pano-acik) · [iliski-haritasi-acik](https://github.com/FlyerFukas/iliski-haritasi-acik) |
-| **Data and statistics** | [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller) · [goz-hizasi](https://github.com/FlyerFukas/goz-hizasi) · [aylik-finans](https://github.com/FlyerFukas/aylik-finans) · [coursework](https://github.com/FlyerFukas/istatistik-okul-projeleri) |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
