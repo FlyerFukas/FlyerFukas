@@ -91,18 +91,64 @@ I make agents, automations and data products for work where a wrong number costs
 </tr>
 </table>
 
-**Also in data:** [goz-hizasi](https://github.com/FlyerFukas/goz-hizasi) on who owns the first page of an online search, [aylik-finans](https://github.com/FlyerFukas/aylik-finans) for turning bank statements into a budget offline, and [coursework](https://github.com/FlyerFukas/istatistik-okul-projeleri) in portfolio optimisation, game theory, R and Excel.
+## More open work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/polimetrics-v2"><img src="assets/polimetrics.gif" width="100%" alt="An e-commerce company matched against 143 approved rules: 67 candidate obligations from 8 regulators, 24 critical"></a>
+<b><a href="https://github.com/FlyerFukas/polimetrics-v2">Polimetrics</a></b> tells a company which Turkish and EU rules apply to it, and what changed this week. Open data and an MCP server. <a href="https://polimetrics.vercel.app/en/">Open it</a>.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/goz-hizasi"><img src="assets/goz.gif" width="100%" alt="Searching for Redoxon shows 72 listings; searching for vitamin C shows none among 66 results"></a>
+<b><a href="https://github.com/FlyerFukas/goz-hizasi">Göz Hizası</a></b> measures who owns the first page of an online search, for one brand family.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/aylik-finans"><img src="assets/aylik.gif" width="100%" alt="Invented bank statement lines sorted into groceries, transport, subscription and salary"></a>
+<b><a href="https://github.com/FlyerFukas/aylik-finans">Aylık Finans</a></b> turns Turkish bank statements into a monthly budget on your own computer.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/istatistik-okul-projeleri"><img src="assets/okul.gif" width="100%" alt="Five findings from the projects, from a portfolio that earns 0.35 percent a day to 32,735 flights"></a>
+<b><a href="https://github.com/FlyerFukas/istatistik-okul-projeleri">Statistics coursework</a></b> six degree projects: portfolio optimisation, game theory, regression, R and Excel.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/commerce-digital-skills"><img src="assets/commerce.gif" width="100%" alt="Five product questions, each matched to the behavioural psychology book that answers it"></a>
+<b><a href="https://github.com/FlyerFukas/commerce-digital-skills">Commerce Digital skills</a></b> answer conversion, pricing and retention questions with five behavioural science books, inside Claude Code.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri"><img src="assets/prdogal.gif" width="100%" alt="The same LinkedIn post before and after: the news moves to the first line"></a>
+<b><a href="https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri">PR and natural writing</a></b> two Claude Code skills that put the news first and keep the writer's own voice.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/erisilebilirlik"><img src="assets/erisim.gif" width="100%" alt="Three scores for one page: 95, 95 and 90 out of 100"></a>
+<b><a href="https://github.com/FlyerFukas/erisilebilirlik">Erişilebilirlik</a></b> checks whether people can use a page without a manual, then names what to fix.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/gorunurluk-pano-acik"><img src="assets/gorunurluk.gif" width="100%" alt="Clicks, views and audit score counting up over a daily trend for a fictional site"></a>
+<b><a href="https://github.com/FlyerFukas/gorunurluk-pano-acik">Visibility dashboard</a></b> search clicks, AI crawler visits and pending fixes for several sites on one page.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/iliski-haritasi-acik"><img src="assets/iliski.gif" width="100%" alt="Sixty days of reminders for three fictional people, due every 14, 30 and 60 days"></a>
+<b><a href="https://github.com/FlyerFukas/iliski-haritasi-acik">İlişki Haritası</a></b> a contact tracker that tells you who to call today.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FlyerFukas/antigravity-sync"><img src="assets/antigrav.gif" width="100%" alt="Files moving between two computers through a shared folder"></a>
+<b><a href="https://github.com/FlyerFukas/antigravity-sync">Antigravity Sync</a></b> keeps two Google Antigravity accounts or computers in step, both ways.
+</td>
+</tr>
+</table>
 
 ## Tests behind the work
 
 <img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: parametrik-olmayan 577, gozetimli-ogrenme 562, dogrusal-modeller 451, kategorik-veri-analizi 450, aramizda-acik 403, regresyon-analizi 363, zaman-serileri 295, gozetimsiz-ogrenme 275, dogrusal-programlama 207, erisilebilirlik 146, yz-iz-denetimi 40">
-
-## More open work
-
-| For | Repositories |
-|---|---|
-| **Claude Code** | [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · [pr-ve-dogal-yazim-skilleri](https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri) · [antigravity-sync](https://github.com/FlyerFukas/antigravity-sync) |
-| **The web** | [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · [gorunurluk-pano-acik](https://github.com/FlyerFukas/gorunurluk-pano-acik) · [iliski-haritasi-acik](https://github.com/FlyerFukas/iliski-haritasi-acik) |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
