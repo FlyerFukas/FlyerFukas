@@ -75,21 +75,27 @@ I make agents, automations and data products for work where a wrong number costs
 <b><a href="https://github.com/FlyerFukas/dogrusal-programlama">dogrusal-programlama</a></b> turns limited hours, budget or stock into the plan that earns the most.
 </td>
 <td valign="top">
-
-**Also in data**
-
-- [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller): compare models with one F test, in R
-- [goz-hizasi](https://github.com/FlyerFukas/goz-hizasi): who owns the first page of an online search
-- [aylik-finans](https://github.com/FlyerFukas/aylik-finans): bank statements to a monthly budget, offline
-- [coursework](https://github.com/FlyerFukas/istatistik-okul-projeleri): portfolio optimisation, game theory, R and Excel
-
+<a href="https://github.com/FlyerFukas/dogrusal-modeller"><img src="assets/modeller.gif" width="100%" alt="Four class means rising from 42 to 70, F 4.56, p 0.017"></a>
+<b><a href="https://github.com/FlyerFukas/dogrusal-modeller">dogrusal-modeller</a></b> tells you whether the differences between groups are bigger than chance.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/kategorik-veri-analizi"><img src="assets/kategorik.gif" width="100%" alt="Men 44.5 percent, women 30.4 percent overall, yet women lead in four of six departments"></a>
+<b><a href="https://github.com/FlyerFukas/kategorik-veri-analizi">kategorik-veri-analizi</a></b> checks whether a percentage survives a second look. Made for surveys and A/B tests.
+</td>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/parametrik-olmayan"><img src="assets/parametrik.gif" width="100%" alt="Skewed ozone readings: mean 42.1, median 31.5"></a>
+<b><a href="https://github.com/FlyerFukas/parametrik-olmayan">parametrik-olmayan</a></b> compares groups when a few extreme values would spoil the average.
 </td>
 </tr>
 </table>
 
+**Also in data:** [goz-hizasi](https://github.com/FlyerFukas/goz-hizasi) on who owns the first page of an online search, [aylik-finans](https://github.com/FlyerFukas/aylik-finans) for turning bank statements into a budget offline, and [coursework](https://github.com/FlyerFukas/istatistik-okul-projeleri) in portfolio optimisation, game theory, R and Excel.
+
 ## Tests behind the work
 
-<img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: gozetimli-ogrenme 562, dogrusal-modeller 451, aramizda-acik 403, regresyon-analizi 363, zaman-serileri 295, gozetimsiz-ogrenme 275, dogrusal-programlama 207, erisilebilirlik 146, yz-iz-denetimi 40">
+<img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: parametrik-olmayan 577, gozetimli-ogrenme 562, dogrusal-modeller 451, kategorik-veri-analizi 450, aramizda-acik 403, regresyon-analizi 363, zaman-serileri 295, gozetimsiz-ogrenme 275, dogrusal-programlama 207, erisilebilirlik 146, yz-iz-denetimi 40">
 
 ## More open work
 
