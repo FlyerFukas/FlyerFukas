@@ -16,42 +16,42 @@ I make agents, automations and data products for work where a wrong number costs
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/mizankopru"><img src="assets/mizankopru.gif" width="100%" alt="Bridge chart from budget 77.0 to actual 71.0 million euro: price, mix, volume, exchange rate"></a>
-<b><a href="https://github.com/FlyerFukas/mizankopru">MizanKöprü</a></b> closes the month for a group of companies and shows why the budget was missed. The AI never touches a number.
+<a href="https://github.com/FlyerFukas/trial-balance-bridge"><img src="assets/mizankopru.gif" width="100%" alt="Bridge chart from budget 77.0 to actual 71.0 million euro: price, mix, volume, exchange rate"></a>
+<b><a href="https://github.com/FlyerFukas/trial-balance-bridge">MizanKöprü</a></b> closes the month for a group of companies and shows why the budget was missed. The AI never touches a number.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/rafradar-kod"><img src="assets/rafradar.gif" width="100%" alt="Searching solgar returns 72 of its products, searching multivitamin returns none in 36 results"></a>
-<b><a href="https://github.com/FlyerFukas/rafradar-kod">RafRadar</a></b> checks whether shoppers can find a brand online when they do not type its name.
+<a href="https://github.com/FlyerFukas/shelf-radar-code"><img src="assets/rafradar.gif" width="100%" alt="Searching solgar returns 72 of its products, searching multivitamin returns none in 36 results"></a>
+<b><a href="https://github.com/FlyerFukas/shelf-radar-code">RafRadar</a></b> checks whether shoppers can find a brand online when they do not type its name.
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/aramizda-acik"><img src="assets/aramizda.gif" width="100%" alt="An anonymous post about a third failed interview gets four replies: ben de, which means me too"></a>
-<b><a href="https://github.com/FlyerFukas/aramizda-acik">Aramızda Kalsın</a></b> is a live social app for what did not work out. People answer with "me too" instead of likes.
+<a href="https://github.com/FlyerFukas/between-us-app"><img src="assets/aramizda.gif" width="100%" alt="An anonymous post about a third failed interview gets four replies: ben de, which means me too"></a>
+<b><a href="https://github.com/FlyerFukas/between-us-app">Aramızda Kalsın</a></b> is a live social app for what did not work out. People answer with "me too" instead of likes.
 </td>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/angie-kod"><img src="assets/angie.gif" width="100%" alt="Angie answers a Turkish question about today's calendar in a chat"></a>
-<b><a href="https://github.com/FlyerFukas/angie-kod">Angie</a></b> is a Telegram assistant that speaks Turkish and looks after calendar, mail and tasks. Built on n8n and Claude.
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/FlyerFukas/gozetimli-ogrenme"><img src="assets/gozetimli.gif" width="100%" alt="With random labels a leaky test reports 73 percent, a fair test 53 percent"></a>
-<b><a href="https://github.com/FlyerFukas/gozetimli-ogrenme">gozetimli-ogrenme</a></b> shows how a model can report 73% on random data, and how to test it fairly.
-</td>
-<td valign="top">
-<a href="https://github.com/FlyerFukas/gozetimsiz-ogrenme"><img src="assets/gozetimsiz.gif" width="100%" alt="K-Means cuts two rings in half, DBSCAN finds both rings"></a>
-<b><a href="https://github.com/FlyerFukas/gozetimsiz-ogrenme">gozetimsiz-ogrenme</a></b> tells you whether the customer groups you found are really there.
+<a href="https://github.com/FlyerFukas/angie-code"><img src="assets/angie.gif" width="100%" alt="Angie answers a Turkish question about today's calendar in a chat"></a>
+<b><a href="https://github.com/FlyerFukas/angie-code">Angie</a></b> is a Telegram assistant that speaks Turkish and looks after calendar, mail and tasks. Built on n8n and Claude.
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/yz-iz-denetimi"><img src="assets/yz.gif" width="100%" alt="Three phrases that read like AI writing are highlighted one by one"></a>
-<b><a href="https://github.com/FlyerFukas/yz-iz-denetimi">yz-iz-denetimi</a></b> marks the lines in your text that read like AI, with a reason and a suggestion. Turkish and English.
+<a href="https://github.com/FlyerFukas/supervised-learning"><img src="assets/gozetimli.gif" width="100%" alt="With random labels a leaky test reports 73 percent, a fair test 53 percent"></a>
+<b><a href="https://github.com/FlyerFukas/supervised-learning">supervised-learning</a></b> shows how a model can report 73% on random data, and how to test it fairly.
 </td>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/gelir-gider"><img src="assets/gelirgider.gif" width="100%" alt="A month of sample spending split into fixed costs, instalments and everything else"></a>
-<b><a href="https://github.com/FlyerFukas/gelir-gider">Gelir Gider</a></b> is a budget app that keeps your records on your phone. <a href="https://gelir-gider-iota.vercel.app">Open it</a>.
+<a href="https://github.com/FlyerFukas/unsupervised-learning"><img src="assets/gozetimsiz.gif" width="100%" alt="K-Means cuts two rings in half, DBSCAN finds both rings"></a>
+<b><a href="https://github.com/FlyerFukas/unsupervised-learning">unsupervised-learning</a></b> tells you whether the customer groups you found are really there.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/ai-writing-check"><img src="assets/yz.gif" width="100%" alt="Three phrases that read like AI writing are highlighted one by one"></a>
+<b><a href="https://github.com/FlyerFukas/ai-writing-check">ai-writing-check</a></b> marks the lines in your text that read like AI, with a reason and a suggestion. Turkish and English.
+</td>
+<td valign="top">
+<a href="https://github.com/FlyerFukas/income-expense-tracker"><img src="assets/gelirgider.gif" width="100%" alt="A month of sample spending split into fixed costs, instalments and everything else"></a>
+<b><a href="https://github.com/FlyerFukas/income-expense-tracker">Income and Expense Tracker</a></b> is a budget app that keeps your records on your phone. <a href="https://gelir-gider-iota.vercel.app">Open it</a>.
 </td>
 </tr>
 </table>
@@ -61,32 +61,32 @@ I make agents, automations and data products for work where a wrong number costs
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/zaman-serileri"><img src="assets/zaman.gif" width="100%" alt="Eleven years of airline passengers, then a forecast for the twelfth: 6.7 percent average miss, 11 of 12 months inside the band"></a>
-<b><a href="https://github.com/FlyerFukas/zaman-serileri">zaman-serileri</a></b> forecasts next year from monthly numbers and tells you when the model is not good enough yet.
+<a href="https://github.com/FlyerFukas/time-series-forecasting"><img src="assets/zaman.gif" width="100%" alt="Eleven years of airline passengers, then a forecast for the twelfth: 6.7 percent average miss, 11 of 12 months inside the band"></a>
+<b><a href="https://github.com/FlyerFukas/time-series-forecasting">time-series-forecasting</a></b> forecasts next year from monthly numbers and tells you when the model is not good enough yet.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/regresyon-analizi"><img src="assets/regresyon.gif" width="100%" alt="One of 11 points is flagged; refitting without it moves the slope from 0.50 to 0.35"></a>
-<b><a href="https://github.com/FlyerFukas/regresyon-analizi">regresyon-analizi</a></b> finds the data point that is bending your regression before it bends your decision.
+<a href="https://github.com/FlyerFukas/regression-analysis"><img src="assets/regresyon.gif" width="100%" alt="One of 11 points is flagged; refitting without it moves the slope from 0.50 to 0.35"></a>
+<b><a href="https://github.com/FlyerFukas/regression-analysis">regression-analysis</a></b> finds the data point that is bending your regression before it bends your decision.
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/dogrusal-programlama"><img src="assets/dogrusal.gif" width="100%" alt="The profit line stops at 80 tables and 30 chairs, profit 4,100"></a>
-<b><a href="https://github.com/FlyerFukas/dogrusal-programlama">dogrusal-programlama</a></b> turns limited hours, budget or stock into the plan that earns the most.
+<a href="https://github.com/FlyerFukas/linear-programming"><img src="assets/dogrusal.gif" width="100%" alt="The profit line stops at 80 tables and 30 chairs, profit 4,100"></a>
+<b><a href="https://github.com/FlyerFukas/linear-programming">linear-programming</a></b> turns limited hours, budget or stock into the plan that earns the most.
 </td>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/dogrusal-modeller"><img src="assets/modeller.gif" width="100%" alt="Four class means rising from 42 to 70, F 4.56, p 0.017"></a>
-<b><a href="https://github.com/FlyerFukas/dogrusal-modeller">dogrusal-modeller</a></b> tells you whether the differences between groups are bigger than chance.
+<a href="https://github.com/FlyerFukas/linear-models"><img src="assets/modeller.gif" width="100%" alt="Four class means rising from 42 to 70, F 4.56, p 0.017"></a>
+<b><a href="https://github.com/FlyerFukas/linear-models">linear-models</a></b> tells you whether the differences between groups are bigger than chance.
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/kategorik-veri-analizi"><img src="assets/kategorik.gif" width="100%" alt="Men 44.5 percent, women 30.4 percent overall, yet women lead in four of six departments"></a>
-<b><a href="https://github.com/FlyerFukas/kategorik-veri-analizi">kategorik-veri-analizi</a></b> checks whether a percentage survives a second look. Made for surveys and A/B tests.
+<a href="https://github.com/FlyerFukas/categorical-data-analysis"><img src="assets/kategorik.gif" width="100%" alt="Men 44.5 percent, women 30.4 percent overall, yet women lead in four of six departments"></a>
+<b><a href="https://github.com/FlyerFukas/categorical-data-analysis">categorical-data-analysis</a></b> checks whether a percentage survives a second look. Made for surveys and A/B tests.
 </td>
 <td valign="top">
-<a href="https://github.com/FlyerFukas/parametrik-olmayan"><img src="assets/parametrik.gif" width="100%" alt="Skewed ozone readings: mean 42.1, median 31.5"></a>
-<b><a href="https://github.com/FlyerFukas/parametrik-olmayan">parametrik-olmayan</a></b> compares groups when a few extreme values would spoil the average.
+<a href="https://github.com/FlyerFukas/nonparametric-tests"><img src="assets/parametrik.gif" width="100%" alt="Skewed ozone readings: mean 42.1, median 31.5"></a>
+<b><a href="https://github.com/FlyerFukas/nonparametric-tests">nonparametric-tests</a></b> compares groups when a few extreme values would spoil the average.
 </td>
 </tr>
 </table>
@@ -100,18 +100,18 @@ I make agents, automations and data products for work where a wrong number costs
 <b><a href="https://github.com/FlyerFukas/polimetrics-v2">Polimetrics</a></b> tells a company which Turkish and EU rules apply to it, and what changed this week. Open data and an MCP server. <a href="https://polimetrics.vercel.app/en/">Open it</a>.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/goz-hizasi"><img src="assets/goz.gif" width="100%" alt="Searching for Redoxon shows 72 listings; searching for vitamin C shows none among 66 results"></a>
-<b><a href="https://github.com/FlyerFukas/goz-hizasi">Göz Hizası</a></b> measures who owns the first page of an online search, for one brand family.
+<a href="https://github.com/FlyerFukas/eye-level"><img src="assets/goz.gif" width="100%" alt="Searching for Redoxon shows 72 listings; searching for vitamin C shows none among 66 results"></a>
+<b><a href="https://github.com/FlyerFukas/eye-level">Eye Level</a></b> measures who owns the first page of an online search, for one brand family.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/aylik-finans"><img src="assets/aylik.gif" width="100%" alt="Invented bank statement lines sorted into groceries, transport, subscription and salary"></a>
-<b><a href="https://github.com/FlyerFukas/aylik-finans">Aylık Finans</a></b> turns Turkish bank statements into a monthly budget on your own computer.
+<a href="https://github.com/FlyerFukas/monthly-finance"><img src="assets/aylik.gif" width="100%" alt="Invented bank statement lines sorted into groceries, transport, subscription and salary"></a>
+<b><a href="https://github.com/FlyerFukas/monthly-finance">Monthly Finance</a></b> turns Turkish bank statements into a monthly budget on your own computer.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/istatistik-okul-projeleri"><img src="assets/okul.gif" width="100%" alt="Five findings from the projects, from a portfolio that earns 0.35 percent a day to 32,735 flights"></a>
-<b><a href="https://github.com/FlyerFukas/istatistik-okul-projeleri">Statistics coursework</a></b> six degree projects: portfolio optimisation, game theory, regression, R and Excel.
+<a href="https://github.com/FlyerFukas/statistics-coursework"><img src="assets/okul.gif" width="100%" alt="Five findings from the projects, from a portfolio that earns 0.35 percent a day to 32,735 flights"></a>
+<b><a href="https://github.com/FlyerFukas/statistics-coursework">Statistics coursework</a></b> six degree projects: portfolio optimisation, game theory, regression, R and Excel.
 </td>
 </tr>
 <tr>
@@ -120,24 +120,24 @@ I make agents, automations and data products for work where a wrong number costs
 <b><a href="https://github.com/FlyerFukas/commerce-digital-skills">Commerce Digital skills</a></b> answer conversion, pricing and retention questions with five behavioural science books, inside Claude Code.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri"><img src="assets/prdogal.gif" width="100%" alt="The same LinkedIn post before and after: the news moves to the first line"></a>
-<b><a href="https://github.com/FlyerFukas/pr-ve-dogal-yazim-skilleri">PR and natural writing</a></b> two Claude Code skills that put the news first and keep the writer's own voice.
+<a href="https://github.com/FlyerFukas/pr-and-natural-writing-skills"><img src="assets/prdogal.gif" width="100%" alt="The same LinkedIn post before and after: the news moves to the first line"></a>
+<b><a href="https://github.com/FlyerFukas/pr-and-natural-writing-skills">PR and natural writing</a></b> two Claude Code skills that put the news first and keep the writer's own voice.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/erisilebilirlik"><img src="assets/erisim.gif" width="100%" alt="Three scores for one page: 95, 95 and 90 out of 100"></a>
-<b><a href="https://github.com/FlyerFukas/erisilebilirlik">Erişilebilirlik</a></b> checks whether people can use a page without a manual, then names what to fix.
+<a href="https://github.com/FlyerFukas/usability-audit"><img src="assets/erisim.gif" width="100%" alt="Three scores for one page: 95, 95 and 90 out of 100"></a>
+<b><a href="https://github.com/FlyerFukas/usability-audit">Usability Audit</a></b> checks whether people can use a page without a manual, then names what to fix.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/gorunurluk-pano-acik"><img src="assets/gorunurluk.gif" width="100%" alt="Clicks, views and audit score counting up over a daily trend for a fictional site"></a>
-<b><a href="https://github.com/FlyerFukas/gorunurluk-pano-acik">Visibility dashboard</a></b> search clicks, AI crawler visits and pending fixes for several sites on one page.
+<a href="https://github.com/FlyerFukas/visibility-dashboard"><img src="assets/gorunurluk.gif" width="100%" alt="Clicks, views and audit score counting up over a daily trend for a fictional site"></a>
+<b><a href="https://github.com/FlyerFukas/visibility-dashboard">Visibility dashboard</a></b> search clicks, AI crawler visits and pending fixes for several sites on one page.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/FlyerFukas/iliski-haritasi-acik"><img src="assets/iliski.gif" width="100%" alt="Sixty days of reminders for three fictional people, due every 14, 30 and 60 days"></a>
-<b><a href="https://github.com/FlyerFukas/iliski-haritasi-acik">İlişki Haritası</a></b> a contact tracker that tells you who to call today.
+<a href="https://github.com/FlyerFukas/relationship-map"><img src="assets/iliski.gif" width="100%" alt="Sixty days of reminders for three fictional people, due every 14, 30 and 60 days"></a>
+<b><a href="https://github.com/FlyerFukas/relationship-map">Relationship Map</a></b> a contact tracker that tells you who to call today.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/FlyerFukas/antigravity-sync"><img src="assets/antigrav.gif" width="100%" alt="Files moving between two computers through a shared folder"></a>
@@ -148,7 +148,7 @@ I make agents, automations and data products for work where a wrong number costs
 
 ## Tests behind the work
 
-<img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: parametrik-olmayan 577, gozetimli-ogrenme 562, dogrusal-modeller 451, kategorik-veri-analizi 450, aramizda-acik 403, regresyon-analizi 363, zaman-serileri 295, gozetimsiz-ogrenme 275, dogrusal-programlama 207, erisilebilirlik 146, yz-iz-denetimi 40">
+<img src="assets/testler.gif" width="100%" alt="Automated checks passing in December 2026: nonparametric-tests 577, supervised-learning 562, linear-models 451, categorical-data-analysis 450, between-us-app 403, regression-analysis 363, time-series-forecasting 295, unsupervised-learning 275, linear-programming 207, usability-audit 146, ai-writing-check 40">
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -165,10 +165,10 @@ I make agents, automations and data products for work where a wrong number costs
 
 <!-- son-isler basla -->
 - [polimetrics-v2](https://github.com/FlyerFukas/polimetrics-v2) · 2026-12-21
-- [kategorik-veri-analizi](https://github.com/FlyerFukas/kategorik-veri-analizi) · 2026-12-21
-- [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller) · 2026-12-21
-- [regresyon-analizi](https://github.com/FlyerFukas/regresyon-analizi) · 2026-12-21
-- [zaman-serileri](https://github.com/FlyerFukas/zaman-serileri) · 2026-12-21
+- [categorical-data-analysis](https://github.com/FlyerFukas/categorical-data-analysis) · 2026-12-21
+- [linear-models](https://github.com/FlyerFukas/linear-models) · 2026-12-21
+- [regression-analysis](https://github.com/FlyerFukas/regression-analysis) · 2026-12-21
+- [time-series-forecasting](https://github.com/FlyerFukas/time-series-forecasting) · 2026-12-21
 <!-- son-isler bitir -->
 
 </details>
