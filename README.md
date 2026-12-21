@@ -1,10 +1,10 @@
 <img src="assets/hero.gif" width="100%" alt="Furkan Akduman. I build AI systems that check their own work. Istanbul, AI automation, statistics. A scan line crosses a grid of coloured squares and finds 14 of 14 planted errors.">
 
 <p align="center">
-  <a href="https://furkanakduman.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2436E8?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://flyerfukas.github.io"><img src="https://img.shields.io/badge/Portfolio-2436E8?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/furkanakduman/"><img src="https://img.shields.io/badge/LinkedIn-C2186B?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://aramizdakalsin.app"><img src="https://img.shields.io/badge/Live_app-B3202C?style=for-the-badge" alt="Live app: Aramızda Kalsın"></a>
-  <a href="https://furkanakduman.vercel.app/demo/mizankopru/index.html"><img src="https://img.shields.io/badge/Live_demo-0A6B43?style=for-the-badge" alt="Live demo: MizanKöprü"></a>
+  <a href="https://flyerfukas.github.io/demo/mizankopru/index.html"><img src="https://img.shields.io/badge/Live_demo-0A6B43?style=for-the-badge" alt="Live demo: MizanKöprü"></a>
 </p>
 
 I make agents, automations and data products for work where a wrong number costs money. The grid above shows a real result: MizanKöprü was given demo accounts with 14 hidden errors and found all of them.
