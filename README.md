@@ -118,11 +118,11 @@ I make agents, automations and data products for work where a wrong number costs
 <summary><b>Recently updated</b></summary>
 
 <!-- son-isler basla -->
-- [aylik-finans](https://github.com/FlyerFukas/aylik-finans) · 2026-12-20
-- [istatistik-okul-projeleri](https://github.com/FlyerFukas/istatistik-okul-projeleri) · 2026-12-20
-- [gelir-gider](https://github.com/FlyerFukas/gelir-gider) · 2026-12-20
-- [erisilebilirlik](https://github.com/FlyerFukas/erisilebilirlik) · 2026-12-20
-- [commerce-digital-skills](https://github.com/FlyerFukas/commerce-digital-skills) · 2026-12-20
+- [polimetrics-v2](https://github.com/FlyerFukas/polimetrics-v2) · 2026-12-21
+- [kategorik-veri-analizi](https://github.com/FlyerFukas/kategorik-veri-analizi) · 2026-12-21
+- [dogrusal-modeller](https://github.com/FlyerFukas/dogrusal-modeller) · 2026-12-21
+- [regresyon-analizi](https://github.com/FlyerFukas/regresyon-analizi) · 2026-12-21
+- [zaman-serileri](https://github.com/FlyerFukas/zaman-serileri) · 2026-12-21
 <!-- son-isler bitir -->
 
 </details>
