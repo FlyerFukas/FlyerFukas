@@ -164,11 +164,11 @@ I make agents, automations and data products for work where a wrong number costs
 <summary><b>Recently updated</b></summary>
 
 <!-- son-isler basla -->
-- [veri-katalogu](https://github.com/FlyerFukas/veri-katalogu) · 2026-12-21
+- [veri-katalogu](https://github.com/FlyerFukas/veri-katalogu) · 2026-12-23
+- [FlyerFukas.github.io](https://github.com/FlyerFukas/FlyerFukas.github.io) · 2026-12-22
 - [insan-yazisi-imzasi](https://github.com/FlyerFukas/insan-yazisi-imzasi) · 2026-12-21
-- [FlyerFukas.github.io](https://github.com/FlyerFukas/FlyerFukas.github.io) · 2026-12-21
 - [time-series-forecasting](https://github.com/FlyerFukas/time-series-forecasting) · 2026-12-21
-- [pr-and-natural-writing-skills](https://github.com/FlyerFukas/pr-and-natural-writing-skills) · 2026-12-21
+- [shelf-radar-code](https://github.com/FlyerFukas/shelf-radar-code) · 2026-12-21
 <!-- son-isler bitir -->
 
 </details>
