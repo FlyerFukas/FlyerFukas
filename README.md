@@ -165,10 +165,10 @@ I make agents, automations and data products for work where a wrong number costs
 
 <!-- son-isler basla -->
 - [veri-katalogu](https://github.com/FlyerFukas/veri-katalogu) · 2026-12-23
+- [insan-yazisi-imzasi](https://github.com/FlyerFukas/insan-yazisi-imzasi) · 2026-12-23
+- [polimetrics-v2](https://github.com/FlyerFukas/polimetrics-v2) · 2026-12-23
 - [FlyerFukas.github.io](https://github.com/FlyerFukas/FlyerFukas.github.io) · 2026-12-22
-- [insan-yazisi-imzasi](https://github.com/FlyerFukas/insan-yazisi-imzasi) · 2026-12-21
 - [time-series-forecasting](https://github.com/FlyerFukas/time-series-forecasting) · 2026-12-21
-- [shelf-radar-code](https://github.com/FlyerFukas/shelf-radar-code) · 2026-12-21
 <!-- son-isler bitir -->
 
 </details>
