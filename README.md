@@ -164,7 +164,7 @@ I make agents, automations and data products for work where a wrong number costs
 <summary><b>Recently updated</b></summary>
 
 <!-- son-isler basla -->
-- [veri-katalogu](https://github.com/FlyerFukas/veri-katalogu) · 2026-12-23
+- [veri-katalogu](https://github.com/FlyerFukas/veri-katalogu) · 2026-12-25
 - [insan-yazisi-imzasi](https://github.com/FlyerFukas/insan-yazisi-imzasi) · 2026-12-23
 - [polimetrics-v2](https://github.com/FlyerFukas/polimetrics-v2) · 2026-12-23
 - [FlyerFukas.github.io](https://github.com/FlyerFukas/FlyerFukas.github.io) · 2026-12-22
