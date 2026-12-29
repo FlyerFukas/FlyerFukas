@@ -9,7 +9,7 @@
 
 I make agents, automations and data products for work where a wrong number costs money. The grid above shows a real result: MizanKöprü was given demo accounts with 14 hidden errors and found all of them.
 
-**Looking for:** AI Consultant or AI Automation roles, full time from January 2027. Open to relocation (EU, UAE, Americas) or remote.
+**Looking for:** AI Consultant or AI Automation roles. Graduating in June 2027. Open to relocation (EU, UAE, Americas) or remote.
 
 ## Projects
 
