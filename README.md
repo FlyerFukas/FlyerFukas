@@ -16,6 +16,16 @@ I make agents, automations and data products for work where a wrong number costs
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://flyerfukas.github.io/blind-spot-map/en/"><img src="assets/blindspot.gif" width="100%" alt="772 dots by the year of their latest WPdx water record; the last three years stay empty"></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/FlyerFukas/blind-spot-map">Blind Spot Map</a></b> shows where hunger is at crisis level but the shared water point records are old or missing, in five African countries. Of 772 areas in crisis, none has a WPdx record from the last three years.
+<br><br>
+Open data and open source: FEWS NET, WPdx and a population grid, joined in Python. <a href="https://flyerfukas.github.io/blind-spot-map/en/">Open the map</a>.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/FlyerFukas/trial-balance-bridge"><img src="assets/mizankopru.gif" width="100%" alt="Bridge chart from budget 77.0 to actual 71.0 million euro: price, mix, volume, exchange rate"></a>
 <b><a href="https://github.com/FlyerFukas/trial-balance-bridge">MizanKöprü</a></b> closes the month for a group of companies and shows why the budget was missed. The AI never touches a number.
 </td>
