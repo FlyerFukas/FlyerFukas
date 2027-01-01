@@ -174,11 +174,11 @@ Open data and open source: FEWS NET, WPdx and a population grid, joined in Pytho
 <summary><b>Recently updated</b></summary>
 
 <!-- son-isler basla -->
-- [polimetrics-v2](https://github.com/FlyerFukas/polimetrics-v2) · 2026-12-31
+- [blind-spot-map](https://github.com/FlyerFukas/blind-spot-map) · 2027-01-01
+- [FlyerFukas.github.io](https://github.com/FlyerFukas/FlyerFukas.github.io) · 2027-01-01
+- [polimetrics-v2](https://github.com/FlyerFukas/polimetrics-v2) · 2027-01-01
 - [forest-on-paper](https://github.com/FlyerFukas/forest-on-paper) · 2026-12-30
 - [veri-katalogu](https://github.com/FlyerFukas/veri-katalogu) · 2026-12-30
-- [FlyerFukas.github.io](https://github.com/FlyerFukas/FlyerFukas.github.io) · 2026-12-29
-- [insan-yazisi-imzasi](https://github.com/FlyerFukas/insan-yazisi-imzasi) · 2026-12-26
 <!-- son-isler bitir -->
 
 </details>
